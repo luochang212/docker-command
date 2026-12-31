@@ -30,5 +30,5 @@ WORKDIR /workspace
 # 暴露 Jupyter Lab 默认端口
 EXPOSE 8888
 
-# 启动 Jupyter Lab，设置根目录为工作目录，禁用浏览器，禁用 token
+# 启动 Jupyter Lab，设置根目录为工作目录，禁用浏览器，保留默认身份验证
 CMD ["sh", "-c", "nohup jupyter lab --ip=0.0.0.0 --allow-root --notebook-dir=/ --no-browser > /workspace/jupyter_lab.log 2>&1"]
